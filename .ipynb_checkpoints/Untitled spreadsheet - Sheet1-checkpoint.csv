@@ -1,0 +1,6 @@
+company,country,api_suppliers,single_source_pct,geographic_sites,api_country_concentration,drug_shortages,fda_warnings,recalls,has_serialization
+Teva,Israel,3,65,15,55,8,4,6,1
+Sun Pharma,India,4,58,12,72,5,3,4,1
+Dr. Reddys,India,5,45,10,68,3,2,3,1
+Pfizer,USA,12,18,42,22,1,0,1,1
+Novartis,Switzerland,10,20,38,25,0,0,0,1
